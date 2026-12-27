@@ -1,4 +1,8 @@
 ﻿-------- English --------
+ 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/AZzureDEV/Azure-Audio-Player/main/icon.png" width="15%" alt="Icône de l'application">
+</p>
 
 AZZURE AUDIO PLAYER  ·  v1.0.0
 Music, simple and light.
