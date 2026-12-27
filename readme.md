@@ -34,7 +34,7 @@ Music, simple and light.
   Windows build 20261210  →  https://github.com/shinchiro/mpv-winbuild-cmake
 
 
--------- Francais --------
+-------- 🟦⬜🟧 Francais 🟦⬜🟧 --------
 
 AZZURE AUDIO PLAYER  ·  v1.0.0
 La musique, simple et légère.
